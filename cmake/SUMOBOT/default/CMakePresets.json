@@ -2,8 +2,8 @@
     "version": 6,
     "configurePresets": [
         {
-            "name": "SCHOOL_UBMP_default_conf",
-            "binaryDir": "${fileDir}/../../../_build/SCHOOL-UBMP/default",
+            "name": "SUMOBOT_default_conf",
+            "binaryDir": "${fileDir}/../../../_build/SUMOBOT/default",
             "generator": "Ninja",
             "toolchainFile": "${fileDir}/.generated/toolchain.cmake",
             "cacheVariables": {

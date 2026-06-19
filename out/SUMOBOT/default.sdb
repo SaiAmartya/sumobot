@@ -3,77 +3,54 @@
 [d edition pro ]
 [d chip 16F1459 ]
 [d frameptr 6 ]
-"590 /Users/saiamartya/MPLABProjects/SCHOOL-UBMP/main.c
-[e E2374 . `uc
-MODE_ADVANCED 1
-MODE_SIMPLE 2
-MODE_EXPERIMENTAL 3
-MODE_EDGECENTER 4
-]
 "5 /Applications/microchip/xc8/v3.10/pic/sources/c99/common/awdiv.c
 [v ___awdiv __awdiv `(i  1 e 2 0 ]
 "10 /Applications/microchip/xc8/v3.10/pic/sources/c99/common/sprcadd.c
 [v ___fladd __fladd `(d  1 e 4 0 ]
 "4 /Applications/microchip/xc8/v3.10/pic/sources/c99/common/Umul8_16.c
 [v __Umul8_16 _Umul8_16 `(ui  1 e 2 0 ]
-"141 /Users/saiamartya/MPLABProjects/SCHOOL-UBMP/main.c
-[v _pollKill pollKill `(v  1 e 1 0 ]
-"159
+"47 /Users/saiamartya/Documents/code/sumobot/main.c
 [v _motorsStop motorsStop `(v  1 e 1 0 ]
-"171
+"55
 [v _drive drive `(v  1 e 1 0 ]
-"194
+"75
 [v _spin spin `(v  1 e 1 0 ]
-"203
+"81
 [v _curveForward curveForward `(v  1 e 1 0 ]
-"222
+"95
 [v _settle settle `(v  1 e 1 0 ]
-"236
+"105
 [v _ping ping `(us  1 e 2 0 ]
-"270
-[v _beepMs beepMs `(v  1 e 1 0 ]
-"290
+"134
+[v _beep beep `(v  1 e 1 0 ]
+"146
 [v _searchScan searchScan `(v  1 e 1 0 ]
-"308
+"153
 [v _runAdvanced runAdvanced `(v  1 e 1 0 ]
-"374
+"180
 [v _runSimple runSimple `(v  1 e 1 0 ]
-"423
+"203
 [v _runExperimental runExperimental `(v  1 e 1 0 ]
-"502
+"261
 [v _centerOnOpponent centerOnOpponent `(v  1 e 1 0 ]
-"534
+"288
 [v _runEdgeCenter runEdgeCenter `(v  1 e 1 0 ]
-"590
-[v _confirmMode confirmMode `(E2374  1 e 1 0 ]
-"608
-[v _selectMode selectMode `(E2374  1 e 1 0 ]
-"630
+"327
 [v _main main `(i  1 e 2 0 ]
-"21 /Users/saiamartya/MPLABProjects/SCHOOL-UBMP/UBMP420.c
+"21 /Users/saiamartya/Documents/code/sumobot/UBMP420.c
 [v _OSC_config OSC_config `(v  1 e 1 0 ]
 "29
 [v _UBMP4_config UBMP4_config `(v  1 e 1 0 ]
-[s S86 . 1 `uc 1 RA0 1 0 :1:0 
-`uc 1 RA1 1 0 :1:1 
-`uc 1 . 1 0 :1:2 
-`uc 1 RA3 1 0 :1:3 
-`uc 1 RA4 1 0 :1:4 
-`uc 1 RA5 1 0 :1:5 
-]
-"428 /Users/saiamartya/.mchp_packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8/pic/include/proc/pic16f1459.h
-[u S93 . 1 `S86 1 . 1 0 ]
-[v _PORTAbits PORTAbits `VES93  1 e 1 @12 ]
-[s S163 . 1 `uc 1 . 1 0 :4:0 
+[s S143 . 1 `uc 1 . 1 0 :4:0 
 `uc 1 RB4 1 0 :1:4 
 `uc 1 RB5 1 0 :1:5 
 `uc 1 RB6 1 0 :1:6 
 `uc 1 RB7 1 0 :1:7 
 ]
-"472
-[u S169 . 1 `S163 1 . 1 0 ]
-[v _PORTBbits PORTBbits `VES169  1 e 1 @13 ]
-[s S126 . 1 `uc 1 RC0 1 0 :1:0 
+"472 /Users/saiamartya/.mchp_packs/Microchip/PIC12-16F1xxx_DFP/1.9.258/xc8/pic/include/proc/pic16f1459.h
+[u S149 . 1 `S143 1 . 1 0 ]
+[v _PORTBbits PORTBbits `VES149  1 e 1 @13 ]
+[s S109 . 1 `uc 1 RC0 1 0 :1:0 
 `uc 1 RC1 1 0 :1:1 
 `uc 1 RC2 1 0 :1:2 
 `uc 1 RC3 1 0 :1:3 
@@ -83,8 +60,8 @@ MODE_EDGECENTER 4
 `uc 1 RC7 1 0 :1:7 
 ]
 "514
-[u S135 . 1 `S126 1 . 1 0 ]
-[v _PORTCbits PORTCbits `VES135  1 e 1 @14 ]
+[u S118 . 1 `S109 1 . 1 0 ]
+[v _PORTCbits PORTCbits `VES118  1 e 1 @14 ]
 "988
 [v _TRISA TRISA `VEuc  1 e 1 @140 ]
 "1015
@@ -117,18 +94,18 @@ MODE_EDGECENTER 4
 [v _ADCON2 ADCON2 `VEuc  1 e 1 @159 ]
 "1850
 [v _LATA LATA `VEuc  1 e 1 @268 ]
-[s S147 . 1 `uc 1 . 1 0 :4:0 
+[s S130 . 1 `uc 1 . 1 0 :4:0 
 `uc 1 LATA4 1 0 :1:4 
 `uc 1 LATA5 1 0 :1:5 
 ]
 "1862
-[u S151 . 1 `S147 1 . 1 0 ]
-[v _LATAbits LATAbits `VES151  1 e 1 @268 ]
+[u S134 . 1 `S130 1 . 1 0 ]
+[v _LATAbits LATAbits `VES134  1 e 1 @268 ]
 "1877
 [v _LATB LATB `VEuc  1 e 1 @269 ]
 "1916
 [v _LATC LATC `VEuc  1 e 1 @270 ]
-[s S103 . 1 `uc 1 LATC0 1 0 :1:0 
+[s S86 . 1 `uc 1 LATC0 1 0 :1:0 
 `uc 1 LATC1 1 0 :1:1 
 `uc 1 LATC2 1 0 :1:2 
 `uc 1 LATC3 1 0 :1:3 
@@ -138,8 +115,8 @@ MODE_EDGECENTER 4
 `uc 1 LATC7 1 0 :1:7 
 ]
 "1933
-[u S112 . 1 `S103 1 . 1 0 ]
-[v _LATCbits LATCbits `VES112  1 e 1 @270 ]
+[u S95 . 1 `S86 1 . 1 0 ]
+[v _LATCbits LATCbits `VES95  1 e 1 @270 ]
 "2503
 [v _ANSELA ANSELA `VEuc  1 e 1 @396 ]
 "2532
@@ -158,119 +135,88 @@ MODE_EDGECENTER 4
 [v _GO GO `VEb  1 e 0 @1257 ]
 "6925
 [v _PLLRDY PLLRDY `VEb  1 e 0 @1238 ]
-"74 /Users/saiamartya/MPLABProjects/SCHOOL-UBMP/main.c
+"33 /Users/saiamartya/Documents/code/sumobot/main.c
 [v _rampDuty rampDuty `DC[3]uc  1 s 3 rampDuty ]
-"118
-[v _backupEnabled backupEnabled `VEa  1 e 1 0 ]
-"134
-[v _killCount killCount `us  1 s 2 killCount ]
-"282
-[v _searchMisses searchMisses `us  1 s 2 searchMisses ]
-"630
+"327
 [v _main main `(i  1 e 2 0 ]
 {
-"648
+"338
+[v main@mode mode `uc  1 a 1 20 ]
+"355
 } 0
-"608
-[v _selectMode selectMode `(E2374  1 e 1 0 ]
-{
-"610
-[v selectMode@hb hb `us  1 a 2 12 ]
-"627
-} 0
-"590
-[v _confirmMode confirmMode `(E2374  1 e 1 0 ]
-{
-[v confirmMode@m m `E2374  1 p 1 wreg ]
-"593
-[v confirmMode@b b `uc  1 a 1 8 ]
-"590
-[v confirmMode@m m `E2374  1 p 1 wreg ]
-"592
-[v confirmMode@m m `E2374  1 p 1 9 ]
-"605
-} 1
-"374
+"180
 [v _runSimple runSimple `(v  1 e 1 0 ]
 {
-"380
-[v runSimple@ticks ticks `us  1 a 2 10 ]
-"381
-[v runSimple@present present `a  1 a 1 7 ]
-"376
-[v runSimple@ramming ramming `a  1 a 1 9 ]
-"402
-} 0
-"423
-[v _runExperimental runExperimental `(v  1 e 1 0 ]
-{
-"433
-[v runExperimental@ticks ticks `us  1 a 2 13 ]
-"434
-[v runExperimental@present present `a  1 a 1 10 ]
-"425
-[v runExperimental@turnCW turnCW `a  1 a 1 15 ]
-"429
-[v runExperimental@ramp ramp `uc  1 a 1 12 ]
-"426
-[v runExperimental@acquired acquired `a  1 a 1 11 ]
-"428
-[v runExperimental@lostRun lostRun `uc  1 a 1 9 ]
-"427
-[v runExperimental@wasPresent wasPresent `a  1 a 1 7 ]
-"494
+"184
+[v runSimple@ticks ticks `us  1 a 2 2 ]
+"195
 } 0
 "203
+[v _runExperimental runExperimental `(v  1 e 1 0 ]
+{
+"213
+[v runExperimental@ticks ticks `us  1 a 2 13 ]
+"214
+[v runExperimental@present present `a  1 a 1 10 ]
+"205
+[v runExperimental@turnCW turnCW `a  1 a 1 15 ]
+"209
+[v runExperimental@ramp ramp `uc  1 a 1 12 ]
+"206
+[v runExperimental@acquired acquired `a  1 a 1 11 ]
+"208
+[v runExperimental@lostRun lostRun `uc  1 a 1 9 ]
+"207
+[v runExperimental@wasPresent wasPresent `a  1 a 1 7 ]
+"258
+} 0
+"81
 [v _curveForward curveForward `(v  1 e 1 0 ]
 {
 [v curveForward@cw cw `a  1 p 1 wreg ]
-"205
+"83
 [v curveForward@inner inner `uc  1 a 1 5 ]
-"203
+"81
 [v curveForward@cw cw `a  1 p 1 wreg ]
 [v curveForward@fwd fwd `uc  1 p 1 13 ]
-"205
+"83
 [v curveForward@cw cw `a  1 p 1 2 ]
-"215
+"92
 } 1
-"534
+"288
 [v _runEdgeCenter runEdgeCenter `(v  1 e 1 0 ]
 {
-"569
-[v runEdgeCenter@duty_300 duty `uc  1 a 1 17 ]
-"562
-[v runEdgeCenter@duty duty `uc  1 a 1 16 ]
-"543
-[v runEdgeCenter@ticks ticks `us  1 a 2 18 ]
-"544
+"311
+[v runEdgeCenter@duty duty `uc  1 a 1 15 ]
+"296
+[v runEdgeCenter@ticks ticks `us  1 a 2 17 ]
+"297
 [v runEdgeCenter@present present `a  1 a 1 12 ]
-"536
-[v runEdgeCenter@ramp ramp `uc  1 a 1 21 ]
-"538
-[v runEdgeCenter@locked locked `a  1 a 1 20 ]
-"537
-[v runEdgeCenter@graceLeft graceLeft `uc  1 a 1 15 ]
-"539
+"290
+[v runEdgeCenter@ramp ramp `uc  1 a 1 19 ]
+"291
+[v runEdgeCenter@locked locked `a  1 a 1 16 ]
+"292
 [v runEdgeCenter@blink blink `uc  1 a 1 13 ]
-"585
+"324
 } 0
-"502
+"261
 [v _centerOnOpponent centerOnOpponent `(v  1 e 1 0 ]
 {
-[v centerOnOpponent@scanDir scanDir `a  1 p 1 wreg ]
-"521
+[v centerOnOpponent@scanDirection scanDirection `a  1 p 1 wreg ]
+"280
 [v centerOnOpponent@i i `uc  1 a 1 3 ]
-"509
+"268
 [v centerOnOpponent@t t `us  1 a 2 4 ]
-"504
+"263
 [v centerOnOpponent@seen seen `uc  1 a 1 7 ]
-"520
+"279
 [v centerOnOpponent@back back `uc  1 a 1 2 ]
-"502
-[v centerOnOpponent@scanDir scanDir `a  1 p 1 wreg ]
-"504
-[v centerOnOpponent@scanDir scanDir `a  1 p 1 6 ]
-"526
+"261
+[v centerOnOpponent@scanDirection scanDirection `a  1 p 1 wreg ]
+"263
+[v centerOnOpponent@scanDirection scanDirection `a  1 p 1 6 ]
+"285
 } 1
 "5 /Applications/microchip/xc8/v3.10/pic/sources/c99/common/awdiv.c
 [v ___awdiv __awdiv `(i  1 e 2 0 ]
@@ -285,28 +231,18 @@ MODE_EDGECENTER 4
 [v ___awdiv@dividend dividend `i  1 p 2 2 ]
 "41
 } 0
-"308 /Users/saiamartya/MPLABProjects/SCHOOL-UBMP/main.c
+"153 /Users/saiamartya/Documents/code/sumobot/main.c
 [v _runAdvanced runAdvanced `(v  1 e 1 0 ]
 {
-"348
-[v runAdvanced@duty_266 duty `uc  1 a 1 16 ]
-"341
-[v runAdvanced@duty duty `uc  1 a 1 15 ]
-"317
-[v runAdvanced@ticks ticks `us  1 a 2 17 ]
-"318
-[v runAdvanced@present present `a  1 a 1 11 ]
-"312
-[v runAdvanced@locked locked `a  1 a 1 20 ]
-"310
-[v runAdvanced@ramp ramp `uc  1 a 1 19 ]
-"311
-[v runAdvanced@graceLeft graceLeft `uc  1 a 1 14 ]
-"313
-[v runAdvanced@blink blink `uc  1 a 1 12 ]
-"365
+"160
+[v runAdvanced@ticks ticks `us  1 a 2 8 ]
+"155
+[v runAdvanced@ramp ramp `uc  1 a 1 10 ]
+"156
+[v runAdvanced@locked locked `a  1 a 1 7 ]
+"177
 } 0
-"290
+"146
 [v _searchScan searchScan `(v  1 e 1 0 ]
 {
 [v searchScan@cw cw `a  1 p 1 wreg ]
@@ -314,83 +250,74 @@ MODE_EDGECENTER 4
 [v searchScan@duty duty `uc  1 p 1 2 ]
 [v searchScan@periods periods `uc  1 p 1 3 ]
 [v searchScan@pauseMs pauseMs `us  1 p 2 4 ]
-"292
+"148
 [v searchScan@cw cw `a  1 p 1 6 ]
-"301
+"150
 } 1
-"194
+"75
 [v _spin spin `(v  1 e 1 0 ]
 {
 [v spin@cw cw `a  1 p 1 wreg ]
 [v spin@cw cw `a  1 p 1 wreg ]
 [v spin@duty duty `uc  1 p 1 0 ]
 [v spin@periods periods `uc  1 p 1 1 ]
-"196
+"77
 [v spin@cw cw `a  1 p 1 13 ]
-"197
+"78
 } 1
-"171
+"55
 [v _drive drive `(v  1 e 1 0 ]
 {
 [v drive@leftOn leftOn `uc  1 p 1 wreg ]
-"178
+"62
 [v drive@rOn rOn `a  1 a 1 11 ]
-"177
+"61
 [v drive@lOn lOn `a  1 a 1 10 ]
-"175
+"59
 [v drive@q q `uc  1 a 1 12 ]
-"173
+"57
 [v drive@p p `uc  1 a 1 5 ]
-"171
+"55
 [v drive@leftOn leftOn `uc  1 p 1 wreg ]
 [v drive@rightOn rightOn `uc  1 p 1 0 ]
 [v drive@leftFwd leftFwd `a  1 p 1 1 ]
 [v drive@rightFwd rightFwd `a  1 p 1 2 ]
 [v drive@periods periods `uc  1 p 1 3 ]
-"173
+"57
 [v drive@leftOn leftOn `uc  1 p 1 4 ]
-"189
+"72
 } 1
-"222
+"95
 [v _settle settle `(v  1 e 1 0 ]
 {
-"225
+"98
 [v settle@i i `us  1 a 2 3 ]
-"222
+"95
 [v settle@ms ms `us  1 p 2 0 ]
-"230
+"102
 } 0
-"141
-[v _pollKill pollKill `(v  1 e 1 0 ]
-{
-"154
-} 0
-"159
+"47
 [v _motorsStop motorsStop `(v  1 e 1 0 ]
 {
-"163
+"52
 } 0
-"236
+"105
 [v _ping ping `(us  1 e 2 0 ]
 {
-"238
+"107
 [v ping@ticks ticks `us  1 a 2 4 ]
-"239
+"108
 [v ping@guard guard `us  1 a 2 2 ]
-"265
+"131
 } 0
-"270
-[v _beepMs beepMs `(v  1 e 1 0 ]
+"134
+[v _beep beep `(v  1 e 1 0 ]
 {
-"273
-[v beepMs@i i `us  1 a 2 5 ]
-"272
-[v beepMs@cycles cycles `us  1 a 2 3 ]
-"270
-[v beepMs@ms ms `us  1 p 2 0 ]
-"280
+"136
+[v beep@i i `us  1 a 2 1 ]
+"143
 } 0
-"29 /Users/saiamartya/MPLABProjects/SCHOOL-UBMP/UBMP420.c
+"29 /Users/saiamartya/Documents/code/sumobot/UBMP420.c
 [v _UBMP4_config UBMP4_config `(v  1 e 1 0 ]
 {
 "48

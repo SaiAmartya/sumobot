@@ -5,7 +5,7 @@
             "name": "default",
             "id": "",
             "device": "PIC16F1459",
-            "imagePath": "./out/SCHOOL-UBMP/default.elf",
+            "imagePath": "./out/SUMOBOT/default.elf",
             "toolProperties": "default-tool-base",
             "tool": "Simulator",
             "packs": [

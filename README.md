@@ -10,5 +10,5 @@ Cameron Heights 2026 -- built by Sai & Dhairya
 | cmake                          | Generated [CMake](https://cmake.org/) files. May be deleted if user.cmake has not been added                                        |
 | .vscode                        | See [VSCode](https://code.visualstudio.com/docs/getstarted/settings)                                                                |
 | .vscode/settings.json          | Workspace specific settings                                                                                                         |
-| .vscode/SCHOOL-UBMP.mplab.json | The MPLAB project file, should not be deleted                                                                                       |
+| .vscode/SUMOBOT.mplab.json | The MPLAB project file, should not be deleted                                                                                       |
 | out                            | Final build artifacts                                                                                                               |

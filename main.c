@@ -15,7 +15,7 @@ SW5 -> Center-strike logic
 
 #include    "xc.h"              
 #include    "stdint.h"          
-#include    "stdbool.h"         /
+#include    "stdbool.h"         //
 
 #include    "UBMP420.h"         // Include UBMP4.2 constants and functions
 #include <builtins.h>
@@ -171,7 +171,7 @@ void runAdvanced(void)
         {
             locked = false;
             ramp = 0;
-            searchScan(SEARCH_KICK_DUTY, SEARCH_KICK_PERIODS, SETTLE_MS);
+            searchScan(true, SEARCH_KICK_DUTY, SEARCH_KICK_PERIODS, SETTLE_MS);
         }
     }
 }
@@ -250,7 +250,7 @@ void runExperimental(void)
         else
         {
             LED1 = 1;
-            searchScan(SEARCH_KICK_DUTY, SEARCH_KICK_PERIODS, SETTLE_MS);
+            searchScan(true, SEARCH_KICK_DUTY, SEARCH_KICK_PERIODS, SETTLE_MS);
         }
 
         wasPresent = present;
